@@ -1,0 +1,6 @@
+{
+  "name": "Nellai POS",
+  "description": "Cloud-synced wholesale & retail POS, van stock loader, credit tracking, receipt printing, Google Workspace sync, delivery map, and Tamil-English live voice translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
